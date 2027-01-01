@@ -1,5 +1,7 @@
 SocialSphere – Social Media Platform
 
+A Full-Stack Social Networking Application Built Using Python Flask and MongoDB.
+
 A modern social media web application developed using Python Flask and MongoDB. SocialSphere allows users to create accounts, share posts, interact with other users, and build their online community.
 
 Project Overview
