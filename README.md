@@ -8,7 +8,7 @@ SocialSphere is a web-based social networking platform designed to provide users
 
 Dashboard Preview
 
-<!-- Add your SocialSphere dashboard screenshot here -->"SocialSphere Dashboard" (screenshots/dashboard.png)
+![SpaceSphere Dashboard](1798816705201.png)
 
 
 Key Features
