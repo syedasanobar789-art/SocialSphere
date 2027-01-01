@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>{{ user.username }}</h2>
+<form method="post" action="/profile">
+  <textarea name="bio" placeholder="Your bio">{{ user.bio }}</textarea><br>
+  <button type="submit">Save Bio</button>
+</form>
+<h3>My Posts</h3>
+{% for post in posts %}
+  <div class="card">
+    <h4>{{ post.title }}</h4>
+    <p>{{ post.content }}</p>
+  </div>
+{% endfor %}
+{% endblock %}
